@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gestión Cullen</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Gestión Cullen">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#347f55">
+  <link rel="apple-touch-icon" href="icono-180.png">
+  <link rel="icon" type="image/png" href="icono-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: #f6f7f9; color: #16181d; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Inter", sans-serif; }
+    main { max-width: 360px; padding: 32px 24px; text-align: center; }
+    img { width: 96px; height: 96px; border-radius: 22px; }
+    h1 { font-size: 22px; font-weight: 600; margin: 16px 0 24px; }
+    a.boton { display: block; padding: 14px; border-radius: 12px; background: #347f55; color: #fff; text-decoration: none; font-weight: 600; }
+    p { color: #5b616e; font-size: 14px; margin: 20px 0 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="icono-180.png" alt="">
+    <h1>Gestión Cullen</h1>
+    <a class="boton" id="abrir" href="#">Abrir</a>
+    <p>Para tenerla a mano: en el iPhone, Compartir → Agregar a pantalla de inicio. En la Mac, en Safari, Archivo → Agregar al Dock (o en Chrome, Instalar).</p>
+  </main>
+  <script>
+    // La app vive en Google (Apps Script) y pide iniciar sesión con la cuenta del dueño: este link no da acceso a nada.
+    var APP = 'https://script.google.com/macros/s/AKfycbxF1nwgLB40x5PH9N8DT_mkauZBX1EN9wI-VCmfseE6/dev';
+    document.getElementById('abrir').href = APP;
+    // Abierta desde el ícono (pantalla de inicio o Dock): va directo a la app.
+    var desdeIcono = window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
+    if (desdeIcono) window.location.replace(APP);
+  </script>
+</body>
+</html>
