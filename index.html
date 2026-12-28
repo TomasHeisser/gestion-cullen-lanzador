@@ -26,17 +26,9 @@
 <body>
   <main>
     <img src="icono-180.png" alt="">
-    <h1>Gestión Cullen</h1>
-    <a class="boton" id="abrir" href="#">Abrir</a>
-    <p>Para tenerla a mano: en el iPhone, Compartir → Agregar a pantalla de inicio. En la Mac, en Safari, Archivo → Agregar al Dock (o en Chrome, Instalar).</p>
+    <h1>Gestión Cullen ahora es Renty</h1>
+    <a class="boton" href="https://renty-casa.web.app">Abrir Renty</a>
+    <p>Este ícono es de la app anterior: ya lo podés borrar. Para instalar Renty, abrila en Safari: en el iPhone, Compartir → Agregar a inicio; en la Mac, Archivo → Agregar al Dock.</p>
   </main>
-  <script>
-    // La app vive en Google (Apps Script) y pide iniciar sesión con la cuenta del dueño: este link no da acceso a nada.
-    var APP = 'https://script.google.com/macros/s/AKfycbxF1nwgLB40x5PH9N8DT_mkauZBX1EN9wI-VCmfseE6/dev';
-    document.getElementById('abrir').href = APP;
-    // Abierta desde el ícono (pantalla de inicio o Dock): va directo a la app.
-    var desdeIcono = window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
-    if (desdeIcono) window.location.replace(APP);
-  </script>
 </body>
 </html>
